@@ -11,7 +11,7 @@ background-size:100%;}
     width: 50%;
 background-color: rgb(255, 255, 255);
 border: 5px; border-color: black; border-style: solid;
-border-radius: 100%;
+border-radius: 5%;
 height: 100%;
 text-align: center;
 padding-top: 1.5%;
@@ -35,10 +35,12 @@ color: rgb(255, 0, 68);
     width: 80%;
     border: 5px; border-color: rgb(0, 0, 0); border-style: solid;
     text-align: center;
+    margin: 0 auto;
 }
 .actividad{
     font-size: 30px;
     border: 8px; border-style: outset;
     width: 400px;
     text-align: center;
+    margin: 0 auto;
 }
