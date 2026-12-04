@@ -30,17 +30,23 @@ font-size: 30px;
 color: rgb(255, 0, 68);
 }
 
-.actividades{
+main{
     background-color: rgb(255, 255, 255);
     width: 80%;
     border: 5px; border-color: rgb(0, 0, 0); border-style: solid;
     text-align: center;
     margin: 0 auto;
+    border-radius: 5%;
 }
-.actividad{
+li{
     font-size: 30px;
     border: 8px; border-style: outset;
     width: 400px;
     text-align: center;
-    margin: 0 auto;
+    margin: 2% auto;
 }
+a:visited{
+    color: rgb(0, 123, 255);
+}
+a:hover{
+color: rgb(0, 255, 115);}
