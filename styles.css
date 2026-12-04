@@ -1,0 +1,44 @@
+*{
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+}
+body{ background-image: url(img/descarga\ \(4\).jpg);
+background-size:100%;}
+
+.titulo{
+    
+    width: 50%;
+background-color: rgb(255, 255, 255);
+border: 5px; border-color: black; border-style: solid;
+border-radius: 100%;
+height: 100%;
+text-align: center;
+padding-top: 1.5%;
+padding-bottom: 1.5%;
+margin: 30px auto;
+}
+.nombre{
+font-size: 40px;
+}
+.grado{
+color: rgb(173, 0, 46);
+font-size: 30px;
+}
+.modulo{
+    font-size: 25px;
+color: rgb(255, 0, 68);
+}
+
+.actividades{
+    background-color: rgb(255, 255, 255);
+    width: 80%;
+    border: 5px; border-color: rgb(0, 0, 0); border-style: solid;
+    text-align: center;
+}
+.actividad{
+    font-size: 30px;
+    border: 8px; border-style: outset;
+    width: 400px;
+    text-align: center;
+}
