@@ -44,6 +44,8 @@ li{
     width: 400px;
     text-align: center;
     margin: 3% auto;
+    list-style: none;
+    background-color: aqua;
 }
 a:visited{
     color: rgb(26, 137, 255);
