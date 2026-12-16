@@ -1,0 +1,24 @@
+*{margin: 0;
+padding: 0;}
+
+.contenedor{
+    background-color: gainsboro;
+    width: 80vw;
+    height: 70vh;
+    margin: 0 auto;
+    text-align: center
+}
+.fucsia{
+    background-color: fuchsia;
+    width: 60vw;
+    height: 30vh;
+}
+.lima{
+    background-color: lawngreen;
+    width: 20vw;
+    height: 30vh;
+}
+.rojo{
+    background-color: red;
+ width: 80vw; height: 10vh;
+}
