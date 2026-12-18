@@ -1,0 +1,14 @@
+
+.contenedor{
+    width: 90vw;
+    height: 100vh;
+    display: flex;
+    border: 0.1vw solid grey; 
+    margin: 6vw auto;
+}
+.nombres{
+    font-family: serif;
+    margin: 1vw;
+    padding: 0.5vw;
+    background-color: fuchsia;
+}
